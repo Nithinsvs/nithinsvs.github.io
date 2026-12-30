@@ -4,8 +4,9 @@ Static HTML/CSS/JS portfolio for **Nithin SVS**, replacing the original Wix site
 
 ## Structure
 
-- `index.html` — Unity3D projects (*Bob - The Runner*, *Flappy Bird*, *Ball-Bounce*), asset credits, and embedded `Show-Reel` video
-- `unreal.html` — Unreal Engine works (*Interior Walkthrough*, *Final Year Project*, and *Nithin_Showreel* preview)
+- `index.html` — Unity3D projects (*Bob - The Runner*, *Flappy Bird*, *Ball-Bounce*) and asset credits
+- `unreal.html` — Unreal Engine works (*Interior Walkthrough* and *Final Year Project*)
+- `showreel.html` — Dedicated Showreel tab with the embedded `unity-showreel.mp4` player and *Nithin_Showreel* showcase card
 - `about.html` — Bio, skills, direct contact channels, and static `mailto:` contact form
 - `styles.css` & `script.js` — Responsive styling, mobile navigation, project/gallery modal, and email helpers
 - `assets/` — Local images and `unity-showreel.mp4`
@@ -43,4 +44,4 @@ Then open `http://localhost:8080` in your browser.
    - Select branch `main` and folder `/ (root)`, then click **Save**.
 4. Wait 1–2 minutes for the Pages workflow to finish and visit your live URL.
 
-> **Optional:** If you have the local MP4 file for `Nithin_Showreel`, save it as `assets/video/unreal-showreel.mp4` and swap the card in `unreal.html` for a `<video controls>` player like `index.html`.
+> **Optional:** If you have the local MP4 file for `Nithin_Showreel`, save it as `assets/video/unreal-showreel.mp4` and swap the card in `showreel.html` for a `<video controls>` player.
