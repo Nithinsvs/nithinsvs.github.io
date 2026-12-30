@@ -484,9 +484,12 @@ a:hover {
   box-shadow: var(--shadow);
 }
 
-.video-frame video {
+.video-frame video,
+.video-frame iframe {
+  display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
+  border: 0;
   border-radius: var(--radius-sm);
   background: #000;
 }
