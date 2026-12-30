@@ -105,7 +105,7 @@
       const message = contactForm.querySelector('[name="message"]').value.trim();
       const subject = encodeURIComponent(`Portfolio Inquiry from ${name || "Visitor"}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nReply-To: ${email}\n\n${message}`
+        `Name: ${name}\nEmail: ${email}\n\n${message}`
       );
       window.location.href = `mailto:nithinsvs@gmail.com?subject=${subject}&body=${body}`;
     });

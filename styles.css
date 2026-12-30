@@ -683,12 +683,6 @@ a:hover {
   outline: none;
 }
 
-.form-note {
-  margin: 0.65rem 0 0;
-  color: var(--text-muted);
-  font-size: 0.84rem;
-}
-
 /* Modal / Lightbox */
 .modal-backdrop {
   position: fixed;
