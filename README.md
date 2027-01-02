@@ -6,10 +6,10 @@ Static HTML/CSS/JS portfolio for **Nithin SVS**, replacing the original Wix site
 
 - `index.html` — Unity3D projects (*Bob - The Runner*, *Flappy Bird*, *Ball-Bounce*) and asset credits
 - `unreal.html` — Unreal Engine works (*Interior Walkthrough* and *Final Year Project*)
-- `showreel.html` — Dedicated Showreel tab with the embedded YouTube showreel
+- `showreel.html` — Dedicated Showreel tab with the embedded `showreel.mp4` player
 - `about.html` — Bio, skills, direct contact channels, and static `mailto:` contact form
 - `styles.css` & `script.js` — Responsive styling, mobile navigation, project/gallery modal, and email helpers
-- `assets/` — Local portfolio images
+- `assets/` — Local portfolio images and `showreel.mp4`
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages
 
 ## Local Preview
